@@ -34,8 +34,6 @@ namespace Math
             frame.sensorLongitude.value(),
             frame.sensorAltitudeMeters.value()
         );
-        spdlog::info(Constants::Logs::CALC_RAY, ray.origin.getX(), ray.origin.getY(), ray.origin.getZ(),
-            ray.direction.getX(), ray.direction.getY(), ray.direction.getZ());
         return ray;
     }
 
@@ -52,7 +50,6 @@ namespace Math
         if (!frame.gimbalAzimuthDeg) missingFields.push_back(Constants::TelemetryJsonKeys::GIMBAL_AZIMUTH_DEG);
         if (!frame.gimbalElevationDeg) missingFields.push_back(Constants::TelemetryJsonKeys::GIMBAL_ELEVATION_DEG);
 
-        // the image center doesn't need the FOV, any other pixel does
         if (selectedPixel.has_value())
         {
             if (!frame.horizontalFovDeg) missingFields.push_back(Constants::TelemetryJsonKeys::HORIZONTAL_FOV_DEG);
