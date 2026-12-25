@@ -148,15 +148,20 @@
     <ClCompile Include="main.cpp" />
     <ClCompile Include="Common\DotEnv.cpp" />
     <ClCompile Include="Network\TcpSocketReceiver.cpp" />
+    <ClCompile Include="Network\TelemetryJsonParser.cpp" />
+    <ClCompile Include="Network\EngineHttpServer.cpp" />
     <ClCompile Include="Math\GeoCalculator.cpp" />
     <ClCompile Include="Math\GeoConversions.cpp" />
+    <ClCompile Include="Network\UavManagerClient.cpp" />
+    <ClCompile Include="Live\LiveStreamManager.cpp" />
     <ClCompile Include="RayMarching\BlockSkipRayMarcher.cpp" />
     <ClCompile Include="Terrain\GeoTiffHeightProvider.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="..\..\..\..\..\..\Downloads\json.hpp" />
     <ClInclude Include="Common\Constants.hpp" />
     <ClInclude Include="Common\DotEnv.hpp" />
+    <ClInclude Include="Network\UavManagerClient.hpp" />
+    <ClInclude Include="Live\LiveStreamManager.hpp" />
     <ClInclude Include="RayMarching\BlockSkipRayMarcher.hpp" />
     <ClInclude Include="RayMarching\IRayMarching.hpp" />
     <ClInclude Include="Terrain\GeoTiffHeightProvider.hpp" />
@@ -168,11 +173,14 @@
     <ClInclude Include="Models\Bounds.hpp" />
     <ClInclude Include="Models\RayHitResult.hpp" />
     <ClInclude Include="Models\PixelSelection.hpp" />
+    <ClInclude Include="Models\RayResponseRo.hpp" />
     <ClInclude Include="Models\TerrainBlock.hpp" />
     <ClInclude Include="Models\TerrainCell.hpp" />
     <ClInclude Include="Models\LtsRequestType.hpp" />
     <ClInclude Include="Network\ITelemetryReceiver.hpp" />
     <ClInclude Include="Network\TcpSocketReceiver.hpp" />
+    <ClInclude Include="Network\TelemetryJsonParser.hpp" />
+    <ClInclude Include="Network\EngineHttpServer.hpp" />
     <ClInclude Include="Math\IGeoCalculator.hpp" />
     <ClInclude Include="Math\GeoCalculator.hpp" />
     <ClInclude Include="Math\GeoConversions.hpp" />
